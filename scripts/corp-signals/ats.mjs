@@ -71,14 +71,23 @@ function matchTitle(title) {
   return hits.length > 0 ? hits.map((hit) => hit.label) : null
 }
 
+// Every fetcher returns an outcome, not just a board or null.
+//
+//   ok    the board answered and was readable
+//   miss  the board genuinely does not exist, a 404
+//   error the request never got a usable answer
+//
+// The distinction is the whole ballgame for discovery. A miss is evidence that
+// a company has no board and can be recorded as such. An error is the absence
+// of evidence, and treating it as a miss would write "none" into the watchlist
+// during a network outage and never look again.
 async function fetchGreenhouse(slug, failures, { quiet = false } = {}) {
   const url = `https://boards-api.greenhouse.io/v1/boards/${encodeURIComponent(slug)}/jobs`
   const result = await requestJson(url, { minIntervalMs: POLITE_INTERVAL_MS })
   if (!result.ok) {
-    if (!quiet && result.status !== 404) {
-      failures.push(failure('greenhouse', `board ${slug}`, result.reason, { url }))
-    }
-    return null
+    if (result.status === 404) return { outcome: 'miss', url }
+    if (!quiet) failures.push(failure('greenhouse', `board ${slug}`, result.reason, { url }))
+    return { outcome: 'error', url, reason: result.reason }
   }
   const jobs = pick(result.json, ['jobs'])
   if (!Array.isArray(jobs)) {
@@ -88,18 +97,21 @@ async function fetchGreenhouse(slug, failures, { quiet = false } = {}) {
         topLevelKeys: Object.keys(result.json || {}).join(', ')
       })
     )
-    return null
+    return { outcome: 'error', url, reason: 'shape mismatch' }
   }
   return {
-    provider: 'greenhouse',
-    url,
-    roles: jobs.map((job) => ({
-      id: String(pick(job, ['id', 'internal_job_id']) || ''),
-      title: String(pick(job, ['title', 'name']) || ''),
-      url: pick(job, ['absolute_url', 'url']) || url,
-      postedAt: pick(job, ['updated_at', 'first_published', 'created_at']) || null,
-      location: pick(job, ['location.name', 'location', 'offices.0.name']) || null
-    }))
+    outcome: 'ok',
+    board: {
+      provider: 'greenhouse',
+      url,
+      roles: jobs.map((job) => ({
+        id: String(pick(job, ['id', 'internal_job_id']) || ''),
+        title: String(pick(job, ['title', 'name']) || ''),
+        url: pick(job, ['absolute_url', 'url']) || url,
+        postedAt: pick(job, ['updated_at', 'first_published', 'created_at']) || null,
+        location: pick(job, ['location.name', 'location', 'offices.0.name']) || null
+      }))
+    }
   }
 }
 
@@ -107,10 +119,9 @@ async function fetchLever(slug, failures, { quiet = false } = {}) {
   const url = `https://api.lever.co/v0/postings/${encodeURIComponent(slug)}?mode=json`
   const result = await requestJson(url, { minIntervalMs: POLITE_INTERVAL_MS })
   if (!result.ok) {
-    if (!quiet && result.status !== 404) {
-      failures.push(failure('lever', `board ${slug}`, result.reason, { url }))
-    }
-    return null
+    if (result.status === 404) return { outcome: 'miss', url }
+    if (!quiet) failures.push(failure('lever', `board ${slug}`, result.reason, { url }))
+    return { outcome: 'error', url, reason: result.reason }
   }
   const postings = Array.isArray(result.json) ? result.json : pick(result.json, ['postings', 'data'])
   if (!Array.isArray(postings)) {
@@ -120,24 +131,27 @@ async function fetchLever(slug, failures, { quiet = false } = {}) {
         topLevelKeys: Object.keys(result.json || {}).join(', ')
       })
     )
-    return null
+    return { outcome: 'error', url, reason: 'shape mismatch' }
   }
   return {
-    provider: 'lever',
-    url,
-    roles: postings.map((posting) => ({
-      id: String(pick(posting, ['id']) || ''),
-      title: String(pick(posting, ['text', 'title']) || ''),
-      url: pick(posting, ['hostedUrl', 'applyUrl']) || url,
-      // Lever gives epoch milliseconds where Greenhouse gives an ISO string.
-      postedAt: (() => {
-        const raw = pick(posting, ['createdAt', 'created_at'])
-        if (!raw) return null
-        const asNumber = Number(raw)
-        return Number.isFinite(asNumber) ? new Date(asNumber).toISOString() : String(raw)
-      })(),
-      location: pick(posting, ['categories.location', 'location']) || null
-    }))
+    outcome: 'ok',
+    board: {
+      provider: 'lever',
+      url,
+      roles: postings.map((posting) => ({
+        id: String(pick(posting, ['id']) || ''),
+        title: String(pick(posting, ['text', 'title']) || ''),
+        url: pick(posting, ['hostedUrl', 'applyUrl']) || url,
+        // Lever gives epoch milliseconds where Greenhouse gives an ISO string.
+        postedAt: (() => {
+          const raw = pick(posting, ['createdAt', 'created_at'])
+          if (!raw) return null
+          const asNumber = Number(raw)
+          return Number.isFinite(asNumber) ? new Date(asNumber).toISOString() : String(raw)
+        })(),
+        location: pick(posting, ['categories.location', 'location']) || null
+      }))
+    }
   }
 }
 
@@ -149,29 +163,40 @@ async function fetchLever(slug, failures, { quiet = false } = {}) {
  * careers page is the fallback for companies whose board slug does not resemble
  * their name.
  */
-async function discoverAts(company, failures) {
+export async function discoverAts(company, failures) {
   const checkedAt = new Date().toISOString()
   const candidate = company.ats && company.ats.slug_candidate
 
+  // Tracks whether anything at all actually answered. If nothing did, this
+  // company's provider stays unknown so the next run tries again.
+  let gotAnAnswer = false
+  let lastError = null
+
+  const note = (result) => {
+    if (result.outcome === 'error') lastError = result.reason
+    else gotAnAnswer = true
+    return result
+  }
+
   if (candidate) {
-    const greenhouse = await fetchGreenhouse(candidate, failures, { quiet: true })
-    if (greenhouse && greenhouse.roles.length > 0) {
+    const greenhouse = note(await fetchGreenhouse(candidate, failures, { quiet: true }))
+    if (greenhouse.outcome === 'ok' && greenhouse.board.roles.length > 0) {
       return {
         domain: company.domain,
         provider: 'greenhouse',
         slug: candidate,
         checkedAt,
-        evidence: `candidate slug answered with ${greenhouse.roles.length} open roles`
+        evidence: `candidate slug answered with ${greenhouse.board.roles.length} open roles`
       }
     }
-    const lever = await fetchLever(candidate, failures, { quiet: true })
-    if (lever && lever.roles.length > 0) {
+    const lever = note(await fetchLever(candidate, failures, { quiet: true }))
+    if (lever.outcome === 'ok' && lever.board.roles.length > 0) {
       return {
         domain: company.domain,
         provider: 'lever',
         slug: candidate,
         checkedAt,
-        evidence: `candidate slug answered with ${lever.roles.length} open roles`
+        evidence: `candidate slug answered with ${lever.board.roles.length} open roles`
       }
     }
   }
@@ -187,7 +212,13 @@ async function discoverAts(company, failures) {
         timeoutMs: 12000,
         minIntervalMs: POLITE_INTERVAL_MS
       })
-      if (!result.ok) continue
+      if (!result.ok) {
+        // A 404 careers page is an answer. Anything else is a failed fetch.
+        if (result.status === 404) gotAnAnswer = true
+        else lastError = result.reason
+        continue
+      }
+      gotAnAnswer = true
       const html = String(result.body)
       const greenhouse = html.match(/(?:boards|job-boards)\.greenhouse\.io\/(?:embed\/job_board\?for=)?([a-z0-9_-]+)/i)
       if (greenhouse) {
@@ -209,6 +240,25 @@ async function discoverAts(company, failures) {
           evidence: `lever board link found on ${url}`
         }
       }
+    }
+  }
+
+  // Nothing answered, so there is no evidence either way. Leaving this at
+  // unknown costs one retry next run. Recording "none" would be a guess that
+  // never gets revisited, which is how a network outage silently deletes the
+  // strongest signal in the system.
+  if (!gotAnAnswer) {
+    failures.push(
+      failure('ats', `discovery for ${company.name}`, `no source answered, last error was ${lastError}`, {
+        domain: company.domain
+      })
+    )
+    return {
+      domain: company.domain,
+      provider: 'unknown',
+      slug: null,
+      checkedAt,
+      evidence: `discovery inconclusive, nothing answered. Last error was ${lastError}. Will retry.`
     }
   }
 
@@ -253,12 +303,24 @@ export async function collect({
       continue
     }
 
-    const board =
+    const fetched =
       provider === 'greenhouse'
         ? await fetchGreenhouse(slug, failures)
         : await fetchLever(slug, failures)
 
-    if (!board) continue
+    if (fetched.outcome !== 'ok') {
+      // A known slug that now 404s is worth reporting: the company either
+      // changed provider or closed the board.
+      if (fetched.outcome === 'miss') {
+        failures.push(
+          failure(provider, `board ${slug}`, 'known slug returned 404, the board may have moved', {
+            company: company.name
+          })
+        )
+      }
+      continue
+    }
+    const board = fetched.board
     resolved += 1
 
     const key = normaliseDomain(company.domain) || company.name
