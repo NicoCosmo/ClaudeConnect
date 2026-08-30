@@ -1,0 +1,14 @@
+{
+  "name": "lunita-corp-signals",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Corporate Signal Watcher. Public trigger event sourcing for the corporate lane.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "corp:plan": "node scripts/corp-signals.mjs --plan",
+    "corp:run": "node scripts/corp-signals.mjs --run",
+    "corp:probe": "node scripts/corp-signals.mjs --probe",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

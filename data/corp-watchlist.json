@@ -1,0 +1,2107 @@
+{
+  "meta": {
+    "generated": "2026-08-30",
+    "count": 123,
+    "headcount_policy": "Every headcount_band is null on purpose. Rule 5 of the spec is evidence or null, never a default. No headcount in this seed has a citable public origin yet, so none is recorded. Each null is a task for Daniela: source the band from a careers page, an about page or a filing, then set headcount_band and headcount_source together. Until then every signal for that company gates to unknown, never to pass.",
+    "selection_basis": "Companies were selected as ICP hypotheses, not as verified facts. Selection means we believe the company is plausibly 50 to 500 people, headquartered in a target country and in a target vertical. Believing that is why the company is on the list. It is not evidence, which is why nothing here is written into headcount_band.",
+    "ats_policy": "ats.slug_candidate is a guess at the Greenhouse or Lever board slug, derived from the company name. It is never trusted. The discovery step in ats.mjs tests each candidate against the live API and only writes ats.provider and ats.slug when a real board answers. Until then provider stays unknown and the company is skipped by the ATS collector.",
+    "field_notes": {
+      "hq_country": "Public company profile knowledge at seed time. Subject to the same verification pass as headcount.",
+      "work_model": "Always unknown at seed. The news collector detects remote shifts as a signal rather than assuming one.",
+      "vertical": "One of saas, agency, wellness, services."
+    }
+  },
+  "companies": [
+    {
+      "name": "Linear",
+      "domain": "linear.app",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "linear",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Vanta",
+      "domain": "vanta.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "vanta",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Retool",
+      "domain": "retool.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "retool",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Metabase",
+      "domain": "metabase.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "metabase",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Sourcegraph",
+      "domain": "sourcegraph.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "sourcegraph",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Netlify",
+      "domain": "netlify.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "netlify",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Render",
+      "domain": "render.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "render",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Fly.io",
+      "domain": "fly.io",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "flyio",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Supabase",
+      "domain": "supabase.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "supabase",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Clerk",
+      "domain": "clerk.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "clerk",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "WorkOS",
+      "domain": "workos.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "workos",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Courier",
+      "domain": "courier.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "courier",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Mux",
+      "domain": "mux.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "mux",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Coda",
+      "domain": "coda.io",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "coda",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Front",
+      "domain": "front.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "frontapp",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "dbt Labs",
+      "domain": "getdbt.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "dbtlabs",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Density",
+      "domain": "density.io",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "density",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Airbase",
+      "domain": "airbase.io",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "airbase",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Knock",
+      "domain": "knock.app",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "knock",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Height",
+      "domain": "height.app",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "height",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Pilot",
+      "domain": "pilot.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "services",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "pilot",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Collective",
+      "domain": "collective.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "services",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "collective",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Thoughtbot",
+      "domain": "thoughtbot.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "services",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "thoughtbot",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Test Double",
+      "domain": "testdouble.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "services",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "testdouble",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Instrument",
+      "domain": "instrument.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "instrument",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Work and Co",
+      "domain": "work.co",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "workandco",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Barrel",
+      "domain": "barrelny.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "barrel",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Big Spaceship",
+      "domain": "bigspaceship.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "bigspaceship",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Athletics",
+      "domain": "athleticsnyc.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "athletics",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Anomaly",
+      "domain": "anomaly.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "anomaly",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Red Antler",
+      "domain": "redantler.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "redantler",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Focus Lab",
+      "domain": "focuslab.agency",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "focuslab",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Ramotion",
+      "domain": "ramotion.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "ramotion",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Clay",
+      "domain": "clay.global",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "clay",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Fantasy",
+      "domain": "fantasy.co",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "fantasy",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Calm",
+      "domain": "calm.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "wellness",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "calm",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Ritual",
+      "domain": "ritual.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "wellness",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "ritual",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Seed Health",
+      "domain": "seed.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "wellness",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "seedhealth",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "AG1",
+      "domain": "drinkag1.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "wellness",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "ag1",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Moon Juice",
+      "domain": "moonjuice.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "wellness",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "moonjuice",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Sakara Life",
+      "domain": "sakara.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "wellness",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "sakara",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Barrys",
+      "domain": "barrys.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "wellness",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "barrys",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Bala",
+      "domain": "shopbala.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "wellness",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "bala",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Eight Sleep",
+      "domain": "eightsleep.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "wellness",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "eightsleep",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Levels",
+      "domain": "levels.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "wellness",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "levels",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Function Health",
+      "domain": "functionhealth.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "wellness",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "functionhealth",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Parsley Health",
+      "domain": "parsleyhealth.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "wellness",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "parsleyhealth",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Tia",
+      "domain": "asktia.com",
+      "hq_country": "US",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "wellness",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "tia",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "PostHog",
+      "domain": "posthog.com",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "posthog",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Paddle",
+      "domain": "paddle.com",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "paddle",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Cleo",
+      "domain": "meetcleo.com",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "cleo",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Beauhurst",
+      "domain": "beauhurst.com",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "beauhurst",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Peak",
+      "domain": "peak.ai",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "peak",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Signal AI",
+      "domain": "signal-ai.com",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "signalai",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Cuvva",
+      "domain": "cuvva.com",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "cuvva",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Zego",
+      "domain": "zego.com",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "zego",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Habito",
+      "domain": "habito.com",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "habito",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Humaans",
+      "domain": "humaans.io",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "humaans",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Ravio",
+      "domain": "ravio.com",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "ravio",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "CharlieHR",
+      "domain": "charliehr.com",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "charliehr",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Omnipresent",
+      "domain": "omnipresent.com",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "services",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "omnipresent",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Oyster",
+      "domain": "oysterhr.com",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "services",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "oysterhr",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Zoe",
+      "domain": "joinzoe.com",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "wellness",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "zoe",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Huel",
+      "domain": "huel.com",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "wellness",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "huel",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Heights",
+      "domain": "yourheights.com",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "wellness",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "heights",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Form Nutrition",
+      "domain": "formnutrition.com",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "wellness",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "formnutrition",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Wild",
+      "domain": "wearewild.com",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "wellness",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "wild",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Bloom and Wild",
+      "domain": "bloomandwild.com",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "wellness",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "bloomandwild",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Papier",
+      "domain": "papier.com",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "papier",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Mother",
+      "domain": "mother.nyc",
+      "hq_country": "UK",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "mother",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Jane App",
+      "domain": "jane.app",
+      "hq_country": "CA",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "janeapp",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Ada",
+      "domain": "ada.cx",
+      "hq_country": "CA",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "ada",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Vidyard",
+      "domain": "vidyard.com",
+      "hq_country": "CA",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "vidyard",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Unbounce",
+      "domain": "unbounce.com",
+      "hq_country": "CA",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "unbounce",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Rewind",
+      "domain": "rewind.com",
+      "hq_country": "CA",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "rewind",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "MetaLab",
+      "domain": "metalab.com",
+      "hq_country": "CA",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "metalab",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Jam3",
+      "domain": "jam3.com",
+      "hq_country": "CA",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "jam3",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Knix",
+      "domain": "knix.com",
+      "hq_country": "CA",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "wellness",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "knix",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Article",
+      "domain": "article.com",
+      "hq_country": "CA",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "article",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Pitch",
+      "domain": "pitch.com",
+      "hq_country": "DE",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "pitch",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Leapsome",
+      "domain": "leapsome.com",
+      "hq_country": "DE",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "leapsome",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Localyze",
+      "domain": "localyze.com",
+      "hq_country": "DE",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "localyze",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "WorkMotion",
+      "domain": "workmotion.com",
+      "hq_country": "DE",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "services",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "workmotion",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Zenjob",
+      "domain": "zenjob.com",
+      "hq_country": "DE",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "zenjob",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Kontist",
+      "domain": "kontist.com",
+      "hq_country": "DE",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "kontist",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Getsafe",
+      "domain": "hellogetsafe.com",
+      "hq_country": "DE",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "getsafe",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Wunderflats",
+      "domain": "wunderflats.com",
+      "hq_country": "DE",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "wunderflats",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Forto",
+      "domain": "forto.com",
+      "hq_country": "DE",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "forto",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Edenspiekermann",
+      "domain": "edenspiekermann.com",
+      "hq_country": "DE",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "edenspiekermann",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Framer",
+      "domain": "framer.com",
+      "hq_country": "NL",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "framer",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Bunq",
+      "domain": "bunq.com",
+      "hq_country": "NL",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "bunq",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Castor",
+      "domain": "castoredc.com",
+      "hq_country": "NL",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "castor",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Studocu",
+      "domain": "studocu.com",
+      "hq_country": "NL",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "studocu",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Otrium",
+      "domain": "otrium.com",
+      "hq_country": "NL",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "otrium",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Momkai",
+      "domain": "momkai.com",
+      "hq_country": "NL",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "momkai",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Build in Amsterdam",
+      "domain": "buildinamsterdam.com",
+      "hq_country": "NL",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "buildinamsterdam",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Fabrique",
+      "domain": "fabrique.nl",
+      "hq_country": "NL",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "fabrique",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Random Studio",
+      "domain": "randomstudio.com",
+      "hq_country": "NL",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "randomstudio",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Typeform",
+      "domain": "typeform.com",
+      "hq_country": "ES",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "typeform",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Factorial",
+      "domain": "factorialhr.com",
+      "hq_country": "ES",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "factorial",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Red Points",
+      "domain": "redpoints.com",
+      "hq_country": "ES",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "redpoints",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Cobee",
+      "domain": "cobee.io",
+      "hq_country": "ES",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "cobee",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Landbot",
+      "domain": "landbot.io",
+      "hq_country": "ES",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "landbot",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Holded",
+      "domain": "holded.com",
+      "hq_country": "ES",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "holded",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Marfeel",
+      "domain": "marfeel.com",
+      "hq_country": "ES",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "marfeel",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Kenjo",
+      "domain": "kenjo.io",
+      "hq_country": "ES",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "kenjo",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Sesame HR",
+      "domain": "sesamehr.com",
+      "hq_country": "ES",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "sesamehr",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Erretres",
+      "domain": "erretres.com",
+      "hq_country": "ES",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "erretres",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Clip",
+      "domain": "clip.mx",
+      "hq_country": "MX",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "clip",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Konfio",
+      "domain": "konfio.mx",
+      "hq_country": "MX",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "konfio",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Bitso",
+      "domain": "bitso.com",
+      "hq_country": "MX",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "bitso",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Runa",
+      "domain": "runa.mx",
+      "hq_country": "MX",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "runa",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Worky",
+      "domain": "worky.mx",
+      "hq_country": "MX",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "worky",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Anagrama",
+      "domain": "anagrama.com",
+      "hq_country": "MX",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "anagrama",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Firmalt",
+      "domain": "firmalt.com",
+      "hq_country": "MX",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "firmalt",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Habi",
+      "domain": "habi.co",
+      "hq_country": "CO",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "habi",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Truora",
+      "domain": "truora.com",
+      "hq_country": "CO",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "truora",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Frubana",
+      "domain": "frubana.com",
+      "hq_country": "CO",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "frubana",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Pipefy",
+      "domain": "pipefy.com",
+      "hq_country": "BR",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "pipefy",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Rock Content",
+      "domain": "rockcontent.com",
+      "hq_country": "BR",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "agency",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "rockcontent",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Conta Azul",
+      "domain": "contaazul.com",
+      "hq_country": "BR",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "contaazul",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Omie",
+      "domain": "omie.com.br",
+      "hq_country": "BR",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "omie",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    },
+    {
+      "name": "Olist",
+      "domain": "olist.com",
+      "hq_country": "BR",
+      "headcount_band": null,
+      "headcount_source": null,
+      "vertical": "saas",
+      "work_model": "unknown",
+      "ats": {
+        "provider": "unknown",
+        "slug": null,
+        "slug_candidate": "olist",
+        "verified": false
+      },
+      "added": "2026-08-30",
+      "notes": ""
+    }
+  ]
+}

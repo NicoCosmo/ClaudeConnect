@@ -1,0 +1,5 @@
+node_modules/
+
+# Report output. Never commit the rendered reports or the raw dumps.
+reports/*.html
+reports/*.data.json
